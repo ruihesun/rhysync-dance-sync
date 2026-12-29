@@ -7,13 +7,13 @@ This repository provides the anonymized evaluation code, track-disjoint split ma
 ```text
 .
 ├── manifests/
-│   └── split_manifests.json              # AIST++ 3-fold track-disjoint splits & FineDance 140/18/45 split
+│   └── split_manifests.json          # AIST++ 3-fold track-disjoint splits & FineDance 140/18/45 split
 ├── scripts/
-│   ├── run_rhysync_benchmark.py          # 184-dim explicit rhythm descriptors, baselines, SyncNet-TCN, RhySync
-│   ├── run_rhysync_addendum.py           # Cross-genre & nominal iso-tempo controls, calibration & bootstrap CIs
-│   ├── run_rhysync_experiments.py        # 2x2 shortcut audit, beat-phase aliasing, window sweeps, transfer
-│   ├── run_rhysync_full14_3fold.py       # Full 14-model 3-fold rotated AIST++ benchmark
-│   ├── generate_fig1_overview.py         # Figure 1 (protocol & architecture overview)
+│   ├── run_rhysync_benchmark.py      # 184-dim explicit rhythm descriptors, baselines, SyncNet-TCN, RhySync
+│   ├── run_rhysync_addendum.py       # Cross-genre & nominal iso-tempo controls, calibration & bootstrap CIs
+│   ├── run_rhysync_experiments.py    # 2x2 shortcut audit, beat-phase aliasing, window sweeps, transfer
+│   ├── run_rhysync_full14_3fold.py   # Full 14-model 3-fold rotated AIST++ benchmark
+│   ├── generate_fig1_overview.py     # Figure 1 (protocol & architecture overview)
 │   ├── generate_fig2_signal_mechanism.py # Figure 2 (real-signal phase attenuation & Welch coherency)
 │   ├── generate_fig3_shortcut_stress.py  # Figure 3 (shortcut audit, per-fault dispersion, kinematic stress)
 │   └── generate_fig4_aliasing_transfer.py # Figure 4 (beat-phase aliasing, window sweeps, transfer, CPU cost)
