@@ -17,7 +17,7 @@ if "MPLCONFIGDIR" not in os.environ:
         shutil.copyfile(index, Path(cache.name) / index.name)
 
 import fitz
-import generate_fig3_v4_rev as rev
+import generate_fig3_base as rev
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.colors import to_rgb

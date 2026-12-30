@@ -24,7 +24,7 @@ import run_rhysync_benchmark as v3  # noqa: E402
 OUT_DIR = ROOT / "results" / "rhysync_benchmark"
 ADDENDUM_JSON = OUT_DIR / "addendum_v3b.json"
 MANIFEST_JSON = ROOT / "manifests" / "split_manifests.json"
-ONLINE_RES_MD = ROOT / "submission" / "ONLINE_RESOURCE_REPRODUCIBILITY.md"
+ONLINE_RES_MD = ROOT / "submission" / "SUPPLEMENTAL_MATERIAL.md"
 
 
 def make_tempo_matched_wrong_music_split(
@@ -232,7 +232,7 @@ def main() -> None:
     tr, va, te = splits["train"], splits["val"], splits["test"]
 
     # ------------------------------------------------------------------
-    # Export exact split manifests (AIST++ & FineDance) for Online Resource 1
+    # Export exact split manifests (AIST++ & FineDance) for Supplemental Material
     # ------------------------------------------------------------------
     fd_splits, fd_meta = v3.build_finedance_splits(ROOT)
     manifests = {
@@ -583,10 +583,10 @@ def main() -> None:
     ADDENDUM_JSON.write_text(json.dumps(out, indent=2))
     v3.log(f"Saved addendum -> {ADDENDUM_JSON} ({out['runtime_sec']:.1f}s)")
 
-    # Auto-generate code-verified ONLINE_RESOURCE_REPRODUCIBILITY.md directly from actual code constants!
-    md = f"""# Online Resource 1 — Code-Verified Reproducibility Package
+    # Auto-generate code-verified SUPPLEMENTAL_MATERIAL.md directly from actual code constants!
+    md = f"""# Supplemental Material — Code-Verified Reproducibility Package
 
-**Manuscript:** *Phase-Sensitive Rhythm Coupling and Shortcut Auditing for 3D Dance Motion and Music Synchronization* (*Signal, Image and Video Processing*, Springer Nature)
+**Manuscript:** *Explicit Rhythm Features and Temporal Fusion for 3D Dance and Music Synchronization* (*Perceptual and Motor Skills*, SAGE Publications)
 
 > All hyperparameters, split counts, and manifests below are exported programmatically from `scripts/run_rhysync_benchmark.py` and `scripts/run_rhysync_addendum.py`.
 
@@ -642,7 +642,7 @@ def main() -> None:
 - **Environment:** Python `{sys.version.split()[0]}`, PyTorch `{torch.__version__}`, NumPy `{np.__version__}`.
 """
     ONLINE_RES_MD.write_text(md)
-    v3.log(f"Wrote code-verified Online Resource 1 -> {ONLINE_RES_MD}")
+    v3.log(f"Wrote code-verified Supplemental Material -> {ONLINE_RES_MD}")
 
 
 if __name__ == "__main__":

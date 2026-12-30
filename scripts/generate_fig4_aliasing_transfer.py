@@ -7,7 +7,7 @@ import fitz
 import numpy as np
 from PIL import Image
 
-from generate_fig4_v4_rev import (
+from generate_fig4_base import (
     ROOT, write_captions, CHANCE, CHANCE_DASH, DASH, DIRECTIONS, GRAY, INK,
     PHASE_HIST, RAW, TRANSFER_MODELS, OUT, axes_in, chance, contrast_on_white,
     cost_rows, load_sources, model_ticks, panel_letter, plt,
